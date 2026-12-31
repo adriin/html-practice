@@ -213,16 +213,302 @@ a {
 /* About part Ends Here */
 
 
+/* Product page Start Here */
+
+#productPart {
+    background-color: #222831;
+    padding: 268px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.productBackground {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+#productPart .container {
+    position: relative;
+    z-index: 1;
+}
+
+.productHeading h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+.productHeading h2 span {
+    color: #00ADB5;
+}
 
 
+.productImages {
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.productMenu ul {
+    display: flex;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.productMenu ul li a {
+    display: inline-block;
+    padding: 8px 24px;
+    background-color: #393E46;
+    border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+.productMenu ul li:first-child a {
+    background-color: #00ADB5;
+}
+
+.productBox {
+    width: 33.33%;
+    height: 240px;
+    background-color: rgba(57, 62, 70, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.productBox img {
+    width: 80%;
+}
+
+/* Product page Ends Here */
 
 
+/* Contact part Start Here  */
+
+#contactPart {
+    background: #222831;
+    padding: 258px 0 ;
+}
+
+.contactLeft {
+    position: relative;
+    width: 50%;
+ }
+
+.contactLeft img {
+    margin-left: 206px;
+    
+}
+
+.contactLeft h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    color: #fff;
+    width: 600px;
+    line-height: 80px;
+}
+
+.mindcolor {
+    color: #00ADB5;
+}
+
+.contactVector {
+    position: absolute;
+    top: 236px;
+    left: -170px;
+}
+
+.contactContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.contactRight {
+    width: 50%;
+    position: relative;
+}
+
+.contactInput {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.inputBox {
+    width: 50%;
+}
+
+.contactRight label {
+    display: block;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #EEEEEE;
+    margin-bottom: 12px;
+}
+
+.contactRight input {
+    width: 100%;
+    height: 59px;
+    box-sizing: border-box;
+    padding: 0 20px;
+    background: #393E46;
+    border: none;
+    outline: none;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+.contactRight input::placeholder,
+.contactRight textarea::placeholder {
+    color: rgba(238, 238, 238, 0.5);
+}
+
+.messageBox {
+    margin-bottom: 24px;
+}
+
+.contactRight textarea {
+    width: 100%;
+    height: 235px;
+    box-sizing: border-box;
+    padding: 16px 20px;
+    background: #393E46;
+    border: none;
+    outline: none;
+    border-radius: 16px;
+    resize: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #EEEEEE;
+}
+
+.contactRight button {
+    padding: 10px 32px;
+    background: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #EEEEEE;
+    cursor: pointer;
+}
+
+.contactRight button i {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.keyboardVector {
+    position: absolute;
+    width: 100px;
+    top: -160px;
+    left: 70px;
+}
+
+.mailVector {
+    position: absolute;
+    width: 60px;
+    bottom: -70px;
+    right: 60px;
+}
+
+/* Contact part Ends Here  */
 
 
+/* Footer Part Start Here */
 
+#footerPart {
+    background: #222831;
+    padding: 55px 0;
+    height: 400px;
+    box-sizing: border-box;
+}
 
+.footerContent {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
+.footerMenu ul {
+    display: flex;
+    gap: 36px;
+}
 
+.footerMenu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #EEEEEE;
+}
+
+.socialMedia {
+    margin-top: 24px;
+}
+
+.socialMedia ul {
+    display: flex;
+    gap: 16px;
+}
+
+.socialMedia ul li a {
+    width: 36px;
+    height: 36px;
+    background: #393E46;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #EEEEEE;
+    font-size: 16px;
+    transition: all .3s;
+}
+
+.socialMedia ul li a:hover {
+    background: #00ADB5;
+}
+
+.footerBottom {
+    position: absolute;
+    top: 220px;
+    right: 0;
+}
+
+.footerBottom p {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(238, 238, 238, 0.75);
+}
+
+.footerBottom p a {
+    color: rgba(238, 238, 238, 0.75);
+}
+
+/* Footer Part Ends Here */
 
 
 
